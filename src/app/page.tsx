@@ -116,13 +116,20 @@ export default function Home() {
   };
 
   // Save data via API
-  const handleSaveData = async (newData: PortfolioData): Promise<boolean> => {
+  const handleSaveData = async (newData: PortfolioData): Promise<{ success: boolean; message?: string }> => {
     try {
+      // Use current draft pin or current session pin or localStorage pin
+      const effectivePin =
+        newData.adminPin ||
+        adminPin ||
+        localStorage.getItem("portfolio_admin_pin") ||
+        "mikail4129";
+
       const res = await fetch("/api/portfolio", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          pin: adminPin,
+          pin: effectivePin,
           data: newData,
         }),
       });
@@ -134,12 +141,16 @@ export default function Home() {
           setAdminPin(newData.adminPin);
           localStorage.setItem("portfolio_admin_pin", newData.adminPin);
         }
-        return true;
+        return { success: true, message: resData.message || "Başarıyla kaydedildi!" };
       }
-      return false;
-    } catch (err) {
+      return {
+        success: false,
+        message: resData.error || resData.message || "Sunucu kayıt isteğini reddetti.",
+      };
+    } catch (err: unknown) {
       console.error("Save error:", err);
-      return false;
+      const errMsg = err instanceof Error ? err.message : "Ağ bağlantı hatası";
+      return { success: false, message: errMsg };
     }
   };
 

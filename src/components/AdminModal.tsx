@@ -32,7 +32,7 @@ interface AdminModalProps {
   onClose: () => void;
   isAdmin: boolean;
   portfolioData: PortfolioData;
-  onSaveData: (newData: PortfolioData) => Promise<boolean>;
+  onSaveData: (newData: PortfolioData) => Promise<{ success: boolean; message?: string } | boolean>;
   onLoginSuccess: (pin: string) => void;
   adminPin: string;
 }
@@ -101,14 +101,17 @@ export default function AdminModal({
   const handleSave = async () => {
     setSaveStatus("saving");
     setStatusMessage("Kayıt yapılıyor...");
-    const success = await onSaveData(draftData);
-    if (success) {
+    const res = await onSaveData(draftData);
+    const isSuccess = typeof res === "boolean" ? res : res.success;
+    const msg = typeof res === "object" && res.message ? res.message : "";
+
+    if (isSuccess) {
       setSaveStatus("success");
-      setStatusMessage("Tüm değişiklikler başarıyla kalıcı olarak kaydedildi!");
+      setStatusMessage(msg || "Tüm değişiklikler başarıyla kalıcı olarak kaydedildi!");
       setTimeout(() => setSaveStatus("idle"), 3500);
     } else {
       setSaveStatus("error");
-      setStatusMessage("Kayıt sırasında bir hata oluştu.");
+      setStatusMessage(msg || "Kayıt sırasında bir hata oluştu.");
     }
   };
 
