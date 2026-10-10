@@ -1,26 +1,461 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #090d16;
+    --foreground: #f8fafc;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* ==========================================================================
+   DEFAULT DARK THEME (DARK / NIGHT)
+   ========================================================================== */
+html.dark body,
+body:not(.light) {
+  background-color: #090d16;
+  color: #f8fafc;
+}
+
+/* ==========================================================================
+   LIGHT THEME (CLEAN WHITE LIKE KADIRYOLDAS.COM)
+   ========================================================================== */
+html.light,
+html.light body,
+.light,
+.light body {
+  background-color: #ffffff !important;
+  color: #090d16 !important;
+}
+
+/* Top Navigation Bar in Light Mode */
+html.light header {
+  background-color: rgba(255, 255, 255, 0.94) !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05) !important;
+}
+
+html.light header a,
+html.light header .header-name {
+  color: #0f172a !important;
+}
+
+html.light header .header-role {
+  color: #64748b !important;
+}
+
+html.light header nav a.nav-link-item,
+html.light header nav a {
+  color: #334155 !important;
+}
+
+html.light header nav a:hover,
+html.light header nav a.nav-link-item:hover {
+  color: #0284c7 !important;
+}
+
+html.light header .rounded-xl.bg-gradient-to-tr > div {
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+}
+
+html.light header .rounded-xl.bg-gradient-to-tr span {
+  color: #0284c7 !important;
+}
+
+/* Navbar Buttons in Light Mode */
+html.light header button,
+html.light header a[download] {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+html.light header button.bg-slate-800\/80,
+html.light header button.bg-slate-800 {
+  background-color: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #334155 !important;
+}
+
+html.light header button.bg-slate-800\/80:hover,
+html.light header button.bg-slate-800:hover {
+  background-color: #f8fafc !important;
+  border-color: #0284c7 !important;
+  color: #0284c7 !important;
+}
+
+html.light header a.bg-sky-500 {
+  background-color: #0284c7 !important;
+  color: #ffffff !important;
+}
+
+/* Headings in Light Mode */
+html.light h1,
+html.light h2,
+html.light h3,
+html.light h4,
+html.light .text-white {
+  color: #090d16 !important;
+}
+
+/* Text colors in Light Mode */
+html.light p.text-slate-300,
+html.light p.text-slate-400,
+html.light span.text-slate-400,
+html.light div.text-slate-400,
+html.light .text-slate-400 {
+  color: #475569 !important;
+}
+
+html.light .text-slate-300 {
+  color: #334155 !important;
+}
+
+html.light .text-slate-500 {
+  color: #64748b !important;
+}
+
+/* Pill Badges in Hero */
+html.light #hero .inline-flex span:first-child {
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  color: #2563eb !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+}
+
+html.light #hero .inline-flex span:last-child {
+  background-color: #f8fafc !important;
+  border: 1px solid #e2e8f0 !important;
+  color: #475569 !important;
+}
+
+/* Hero Action Buttons in Light Mode */
+html.light #hero a.bg-sky-500 {
+  background-color: #0284c7 !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px -2px rgba(2, 132, 199, 0.3) !important;
+}
+
+html.light #hero a.bg-sky-500:hover {
+  background-color: #0369a1 !important;
+}
+
+html.light #hero button.border-sky-500\/30,
+html.light #hero button {
+  background-color: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #0284c7 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+}
+
+html.light #hero button.border-sky-500\/30:hover,
+html.light #hero button:hover {
+  background-color: #f0f9ff !important;
+  border-color: #0284c7 !important;
+}
+
+html.light #hero a.bg-slate-850,
+html.light #hero a.bg-slate-800\/90,
+html.light #hero a.bg-slate-800,
+html.light #hero a.bg-slate-900 {
+  background-color: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #1e293b !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+}
+
+html.light #hero a.bg-slate-850:hover,
+html.light #hero a.bg-slate-800:hover,
+html.light #hero a.bg-slate-900:hover {
+  background-color: #f8fafc !important;
+  border-color: #0284c7 !important;
+  color: #0284c7 !important;
+}
+
+html.light #hero a.bg-sky-950\/60,
+html.light #hero a.bg-sky-950\/80 {
+  background-color: #f0f9ff !important;
+  border: 1px solid #bae6fd !important;
+  color: #0284c7 !important;
+}
+
+html.light #hero a.bg-sky-950\/60:hover,
+html.light #hero a.bg-sky-950\/80:hover {
+  background-color: #e0f2fe !important;
+  border-color: #0284c7 !important;
+  color: #0369a1 !important;
+}
+
+/* Highlight boxes under Hero */
+html.light #hero .border-t .bg-slate-900\/80 {
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  color: #1e293b !important;
+  box-shadow: 0 2px 8px -2px rgba(0, 0, 0, 0.05) !important;
+}
+
+html.light #hero .border-t .bg-slate-900\/80 span {
+  color: #1e293b !important;
+}
+
+/* Code Card in Hero (TypeScript Block) in Light Mode */
+html.light #hero .lg\:col-span-5 > div {
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.08) !important;
+}
+
+html.light #hero .lg\:col-span-5 .border-b,
+html.light #hero .lg\:col-span-5 .border-t {
+  border-color: #f1f5f9 !important;
+}
+
+html.light #hero .lg\:col-span-5 span.text-slate-400 {
+  color: #475569 !important;
+}
+
+html.light #hero .lg\:col-span-5 span.text-emerald-300 {
+  color: #059669 !important;
+}
+
+html.light #hero .lg\:col-span-5 p.text-amber-200 {
+  color: #b45309 !important;
+}
+
+html.light #hero .lg\:col-span-5 p.text-sky-400 {
+  color: #0284c7 !important;
+}
+
+html.light #hero .lg\:col-span-5 span.text-slate-300 {
+  color: #334155 !important;
+}
+
+/* Sections and dividers in Light Mode */
+html.light section {
+  background-color: transparent !important;
+  border-color: #e2e8f0 !important;
+}
+
+html.light .border-white\/5,
+html.light .border-slate-800,
+html.light .border-slate-800\/80,
+html.light .border-slate-800\/90,
+html.light .border-slate-700 {
+  border-color: #e2e8f0 !important;
+}
+
+/* Cards across all sections (About, Skills, Projects, Experience, Contact) */
+html.light .bg-slate-900,
+html.light .bg-slate-900\/90,
+html.light .bg-slate-900\/80,
+html.light .bg-slate-900\/70,
+html.light .bg-slate-900\/60,
+html.light .bg-slate-900\/50 {
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 4px 16px -2px rgba(0, 0, 0, 0.05) !important;
+}
+
+html.light .bg-slate-950,
+html.light .bg-slate-950\/90,
+html.light .bg-slate-950\/80,
+html.light .bg-slate-950\/70,
+html.light .bg-slate-950\/60,
+html.light .bg-slate-950\/40 {
+  background-color: #f8fafc !important;
+  border: 1px solid #e2e8f0 !important;
+}
+
+/* Category filter buttons in Skills and Projects */
+html.light button.bg-slate-900\/80,
+html.light button.bg-slate-900 {
+  background-color: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #475569 !important;
+}
+
+html.light button.bg-slate-900\/80:hover,
+html.light button.bg-slate-900:hover {
+  background-color: #f1f5f9 !important;
+  color: #0284c7 !important;
+  border-color: #0284c7 !important;
+}
+
+html.light button.bg-sky-500 {
+  background-color: #0284c7 !important;
+  color: #ffffff !important;
+}
+
+/* Skills and Tags */
+html.light span.bg-slate-950,
+html.light span.bg-slate-950\/80 {
+  background-color: #f1f5f9 !important;
+  border: 1px solid #e2e8f0 !important;
+  color: #334155 !important;
+}
+
+/* Contact Inputs & Form in Light Mode */
+html.light input,
+html.light textarea {
+  background-color: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+html.light input:focus,
+html.light textarea:focus {
+  border-color: #0284c7 !important;
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15) !important;
+}
+
+html.light input::placeholder,
+html.light textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+/* Footer in Light Mode */
+html.light footer {
+  background-color: #f8fafc !important;
+  border-top: 1px solid #e2e8f0 !important;
+  color: #475569 !important;
+}
+
+html.light footer .bg-sky-500\/10 {
+  background-color: #e0f2fe !important;
+  border-color: #bae6fd !important;
+  color: #0284c7 !important;
+}
+
+html.light footer a {
+  color: #475569 !important;
+}
+
+html.light footer a:hover {
+  color: #0284c7 !important;
+}
+
+/* ==========================================================================
+   PORTFOLIO SUMMARY MODAL IN LIGHT MODE (CLEAN WHITE LIKE KADIRYOLDAS.COM)
+   ========================================================================== */
+html.light .portfolio-summary-modal {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+  color: #0f172a !important;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important;
+}
+
+html.light .portfolio-summary-modal .modal-header {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+
+html.light .portfolio-summary-modal .modal-header h3 {
+  color: #0f172a !important;
+}
+
+html.light .portfolio-summary-modal .modal-header p {
+  color: #475569 !important;
+}
+
+html.light .portfolio-summary-modal .border-b.bg-slate-950\/50 {
+  background-color: #f8fafc !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+
+html.light .portfolio-summary-modal .border-b.bg-slate-950\/50 button:not(.bg-sky-500) {
+  background-color: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #334155 !important;
+}
+
+html.light .portfolio-summary-modal .border-b.bg-slate-950\/50 button:not(.bg-sky-500):hover {
+  background-color: #f1f5f9 !important;
+  color: #0284c7 !important;
+}
+
+/* Modal Inner Body & Cards */
+html.light .portfolio-summary-modal .overflow-y-auto {
+  background-color: #f8fafc !important;
+}
+
+html.light .portfolio-summary-modal .bg-slate-900\/70,
+html.light .portfolio-summary-modal .bg-slate-900\/60,
+html.light .portfolio-summary-modal .bg-slate-900\/50,
+html.light .portfolio-summary-modal .bg-slate-900 {
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 2px 8px -1px rgba(0, 0, 0, 0.05) !important;
+}
+
+html.light .portfolio-summary-modal h4 {
+  color: #0f172a !important;
+}
+
+html.light .portfolio-summary-modal p {
+  color: #334155 !important;
+}
+
+html.light .portfolio-summary-modal span.text-slate-400,
+html.light .portfolio-summary-modal div.text-slate-400,
+html.light .portfolio-summary-modal span.text-slate-500 {
+  color: #64748b !important;
+}
+
+html.light .portfolio-summary-modal .bg-slate-950 {
+  background-color: #f1f5f9 !important;
+  border: 1px solid #e2e8f0 !important;
+  color: #334155 !important;
+}
+
+html.light .portfolio-summary-modal .border-slate-800,
+html.light .portfolio-summary-modal .border-slate-800\/80,
+html.light .portfolio-summary-modal .border-slate-800\/90,
+html.light .portfolio-summary-modal .border-slate-800\/60,
+html.light .portfolio-summary-modal .border-slate-800\/50 {
+  border-color: #e2e8f0 !important;
+}
+
+/* Modal Footer */
+html.light .portfolio-summary-modal .bg-slate-950\/80 {
+  background-color: #ffffff !important;
+  border-top: 1px solid #e2e8f0 !important;
+}
+
+html.light .portfolio-summary-modal .bg-slate-950\/80 span {
+  color: #64748b !important;
+}
+
+html.light .portfolio-summary-modal .bg-slate-950\/80 button {
+  background-color: #f1f5f9 !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #1e293b !important;
+}
+
+html.light .portfolio-summary-modal .bg-slate-950\/80 button:hover {
+  background-color: #e2e8f0 !important;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+html.dark ::-webkit-scrollbar-track {
+  background: #090d16;
+}
+
+html.light ::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #334155;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
 }
