@@ -465,5 +465,5 @@ export const initialPortfolioData: PortfolioData = {
       badge: "TEKNOFEST Yüksek İrtifa"
     }
   ],
-  adminPin: "admin123"
+  adminPin: "mikail4129"
 };

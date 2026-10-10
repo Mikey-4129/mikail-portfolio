@@ -7,7 +7,7 @@ export async function POST(request: Request) {
     const { pin } = body;
 
     const data = getPortfolioData();
-    const correctPin = data.adminPin || "admin123";
+    const correctPin = data.adminPin || "mikail4129";
 
     if (pin === correctPin) {
       // In production, we can also set an HTTP-only cookie

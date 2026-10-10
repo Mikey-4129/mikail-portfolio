@@ -330,7 +330,7 @@ export default function AdminModal({
               <div className="space-y-1">
                 <h3 className="text-xl font-bold text-white">Yönetici Girişi</h3>
                 <p className="text-xs text-slate-400">
-                  Web sitesini sadece sen düzenleyebilirsin. Varsayılan Admin Şifresi: <code className="text-amber-300 bg-slate-800 px-1 py-0.5 rounded">admin123</code>
+                  Portföy içeriğini ve projeleri düzenlemek için yetkili şifrenizi girin.
                 </p>
               </div>
 

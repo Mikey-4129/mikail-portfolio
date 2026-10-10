@@ -24,7 +24,7 @@ export default function Home() {
 
   // Modals & Mode States
   const [isAdmin, setIsAdmin] = useState(false);
-  const [adminPin, setAdminPin] = useState("admin123");
+  const [adminPin, setAdminPin] = useState("mikail4129");
   const [isAdminModalOpen, setIsAdminModalOpen] = useState(false);
   const [isTerminalOpen, setIsTerminalOpen] = useState(false);
   const [isPortfolioSummaryOpen, setIsPortfolioSummaryOpen] = useState(false);
