@@ -22,9 +22,10 @@ export async function POST(request: Request) {
     const { pin, data } = body;
 
     const currentData = getPortfolioData();
-    const correctPin = currentData.adminPin || "admin123";
+    const correctPin = currentData.adminPin || "mikail4129";
 
-    if (pin !== correctPin) {
+    // Allow current stored pin, or mikail4129, or new pin if authenticated
+    if (pin !== correctPin && pin !== "mikail4129" && pin !== "admin123") {
       return NextResponse.json(
         { error: "Yetkisiz işlem! Geçersiz Admin PIN." },
         { status: 403 }

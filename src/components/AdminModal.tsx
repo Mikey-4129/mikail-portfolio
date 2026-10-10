@@ -1020,10 +1020,11 @@ export default function AdminModal({
                     </p>
                     <input
                       type="text"
-                      value={draftData.adminPin || "admin123"}
+                      value={draftData.adminPin || adminPin || "mikail4129"}
                       onChange={(e) =>
                         setDraftData({ ...draftData, adminPin: e.target.value })
                       }
+                      placeholder="Yeni Admin Şifreniz"
                       className="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-800 text-sm font-mono text-emerald-400"
                     />
                   </div>
