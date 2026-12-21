@@ -105,17 +105,31 @@ export default function Projects({ projects, isAdmin, onEditSection }: ProjectsP
                   </p>
                 </div>
 
-                {/* Project Image Banner if available */}
-                {project.image && (
-                  <div className="relative w-full aspect-[16/10] sm:aspect-video rounded-xl overflow-hidden border border-slate-800 bg-[#070b14] flex items-center justify-center group/img">
-                    <img
-                      src={project.image}
-                      alt={project.title}
-                      loading="lazy"
-                      className="w-full h-full object-contain p-1.5 sm:p-2 filter drop-shadow-md group-hover:scale-[1.03] transition-transform duration-500"
+                {/* Project Video or Image Banner if available */}
+                {project.video ? (
+                  <div className="relative w-full aspect-[16/10] sm:aspect-video rounded-xl overflow-hidden border border-slate-800 bg-[#070b14] flex items-center justify-center">
+                    <video
+                      src={project.video}
+                      poster={project.image}
+                      controls
+                      muted
+                      playsInline
+                      preload="metadata"
+                      className="w-full h-full object-contain bg-[#070b14]"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent pointer-events-none" />
                   </div>
+                ) : (
+                  project.image && (
+                    <div className="relative w-full aspect-[16/10] sm:aspect-video rounded-xl overflow-hidden border border-slate-800 bg-[#070b14] flex items-center justify-center group/img">
+                      <img
+                        src={project.image}
+                        alt={project.title}
+                        loading="lazy"
+                        className="w-full h-full object-contain p-1.5 sm:p-2 filter drop-shadow-md group-hover:scale-[1.03] transition-transform duration-500"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent pointer-events-none" />
+                    </div>
+                  )
                 )}
 
                 {/* Metrics */}

@@ -145,6 +145,7 @@
       "tools": ["ABB RobotStudio", "ABB Robot Programlama", "Siemens TIA Portal", "PLC Programlama", "FAT Testleri", "Devreye Alma"],
       "githubUrl": "",
       "liveUrl": "",
+      "video": "/videos/robotstudio-cell-sim.mp4",
       "image": "/images/troester-robotstudio-3d.png",
       "gallery": [
         "/images/troester-robotstudio-3d.png"

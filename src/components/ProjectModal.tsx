@@ -53,6 +53,25 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
           )}
         </div>
 
+        {/* Simulation Video if available */}
+        {project.video && (
+          <div className="space-y-2 pt-1">
+            <h4 className="font-semibold text-xs uppercase font-mono tracking-wider text-sky-400">
+              Simülasyon Video Kaydı
+            </h4>
+            <div className="relative rounded-2xl overflow-hidden border border-slate-800 bg-[#060a12] shadow-xl p-1">
+              <video
+                src={project.video}
+                poster={project.image}
+                controls
+                playsInline
+                preload="metadata"
+                className="w-full max-h-[420px] rounded-xl bg-[#060a12]"
+              />
+            </div>
+          </div>
+        )}
+
         {/* Project Proof Images / Gallery */}
         {project.gallery && project.gallery.length > 0 && (
           <div className="space-y-2 pt-1">

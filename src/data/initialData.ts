@@ -56,6 +56,7 @@ export interface ProjectItem {
   liveUrl?: string;
   reportUrl?: string;
   architectureDetails: string[];
+  video?: string;
   image?: string;
   gallery?: string[];
 }
@@ -250,6 +251,7 @@ export const initialPortfolioData: PortfolioData = {
       "tools": ["ABB RobotStudio", "ABB Robot Programlama", "Siemens TIA Portal", "PLC Programlama", "FAT Testleri", "Devreye Alma"],
       "githubUrl": "",
       "liveUrl": "",
+      "video": "/videos/robotstudio-cell-sim.mp4",
       "image": "/images/troester-robotstudio-3d.png",
       "gallery": [
         "/images/troester-robotstudio-3d.png"
