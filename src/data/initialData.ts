@@ -124,7 +124,7 @@ export const initialPortfolioData: PortfolioData = {
     "aboutPhilosophy": "Donanım-yazılım entegrasyonu, sistem testi ve doğrulama ile haberleşme protokolleri (PROFINET, CAN-bus, SPI, UART, WebSockets) alanlarındaki deneyimimi savunma sanayiinde güvenilir sistem çözümlerine dönüştürmeyi hedefliyorum.",
     "aboutDetails": [
       "TROESTER Robotics stajında (24 iş günü) ABB RobotStudio ile 3B robot hücresi simülasyonu, ABB robot programlama, Siemens TIA Portal PLC programlama, saha devreye alma ve Fabrika Kabul Testi (FAT) süreçlerinde uygulamalı deneyim kazandım.",
-      "Rokeron Otomotiv stajında (otomotiv şasi üretim tesisi) Siemens PLC/PROFINET arıza teşhisi, ABB robot bakım/TCP kalibrasyonu ve Excel VBA bakım dijitalleştirme yazılımı üzerinde çalıştım.",
+      "Rokeron Otomotiv stajında (otomotiv şasi üretim tesisi) Siemens PLC/PROFINET arıza teşhisi, ABB robot bakım ve Excel VBA bakım dijitalleştirme yazılımı üzerinde çalıştım.",
       "TEKNOFEST Roket Yarışması Yüksek İrtifa kategorisinde (VoltaROKET) ROKETSAN standartlarında aviyonik uçuş kontrol kartı PCB tasarımı ve STM32 telemetri mimarisi geliştirdim.",
       "Çift işlemcili (RP2040 + RPi Zero 2 W) dört ayaklı mobil robot (MTU-2), 5 bölgeli piezo/IR sensör füzyonlu (FSM) taktik IoT bitirme projesi ve ANSYS Workbench modal/rezonans FEA analizlerini uçtan uca tamamladım."
     ]
@@ -389,13 +389,14 @@ export const initialPortfolioData: PortfolioData = {
       "period": "08/2026 – 09/2026 (24 İş Günü)",
       "type": "Staj",
       "location": "Dilovası / Kocaeli",
-      "description": "Ford, Togg ve Mercedes-Benz OEM şasi parçaları üretim tesisinde otomasyon, robotik hücre ve bakım süreçleri.",
+      "description": "Ford, Togg ve Mercedes-Benz OEM şasi parçaları üretim tesisinde Elektrik & Mekanik Otomasyon Bakım Biriminde PLC, robotik hücre bakımı ve dijitalleştirme süreçleri.",
       "highlights": [
-        "Siemens S7-1500/1200 ve ET 200S PLC'lerde TIA Portal v16 online teşhis yaptım; ET 200S PII sınırını 128 Bayttan 1024 Bayta genişleterek Keyence kablosuz barkod okuyucu GSDML PROFINET veri kilitlenmesini çözdüm.",
-        "ABB endüstriyel punta kaynak robotlarında End-Effector adaptör revizyonu, TCP kalibrasyonu ve sensör/kablo arıza teşhisi süreçlerini yürüttüm.",
-        "MTTR ve duruş (Downtime) takibini dijitalleştiren Excel VBA makro yazılımını devreye aldım; 360° 4 yönlü Edge IPC SCADA/Andon fizibilitesini hazırladım."
+        "Siemens SIMATIC S7-1500/S7-1200 ve ET 200S PLC'lerde TIA Portal online arıza teşhisi, Ladder (FB/FC/DB) lojik revizyonları ve sirkülasyon pompası hidrolik soğutma optimizasyonu yaptım.",
+        "PROFINET IP/Device Name çakışmalarını giderdim; ET 200S CPU'da Proses Görüntü Tablosu (PII) boyutunu 1024 Bayta çıkararak kablosuz barkod okuyucu GSDML haberleşme kilitlenmesini çözdüm.",
+        "ABB endüstriyel robotlarda punta kaynak pensesi End-Effector aşınma adaptör değişimi ve PUK/GAK robotik kaynak hücrelerinde arıza giderme çalışmalarına katıldım.",
+        "Bakım ekibinin verilerini dijitalleştiren, çok kullanıcılı, sunucu senkronizasyonlu şifreli Excel VBA Makro yazılımını geliştirdim."
       ],
-      "skills": ["Siemens PLC", "PROFINET GSDML", "ABB Robot TCP", "TIA Portal", "Excel VBA"]
+      "skills": ["Siemens TIA Portal", "S7-1500 / S7-1200", "PROFINET", "ABB Robot Bakım", "Excel VBA"]
     },
     {
       "id": "exp-2",
@@ -404,13 +405,13 @@ export const initialPortfolioData: PortfolioData = {
       "period": "07/2025 – 08/2025 (24 İş Günü)",
       "type": "Staj",
       "location": "Gebze / Kocaeli",
-      "description": "Ağır sanayi ve imalat makinelerinde tersine mühendislik, CAD/CAM takım yolu üretimi ve güç kumanda panosu devreye alma.",
+      "description": "Talaşlı imalat, ağır makine üretimi, CNC işleme ve endüstriyel otomasyon sahasında gözlem ve takip çalışmaları.",
       "highlights": [
-        "Hasarlı endüstriyel parçaların hassas kumpas/mikrometre ölçümlerini alarak SolidWorks ve Siemens NX CAM ile üretim teknik resimlerini ve CNC takım yollarını hazırladım.",
-        "DIN 6935 K-Faktörü sac büküm açınım ve mukavemet hesaplarını gerçekleştirdim.",
-        "Schneider Altivar ATV930 (4kW–200kW) motor sürücüleri ve Yıldız-Üçgen kumanda devrelerinin kablolama, test ve devreye alma süreçlerini yürüttüm."
+        "SolidWorks ile talaşlı imalat parçalarının CAD modellemeleri ve teknik resim revizyonlarını takip ettim.",
+        "DIN 6935 K-Faktörü sac büküm, Bend Allowance (BA) ve yay sabiti (ktc) hesaplamalarını inceledim.",
+        "Yıldız-Üçgen kumanda devreleri, Schneider Altivar ATV930 (4–200 kW) sürücü parametre ayarları, kumanda devresi kontrollü pano montajı ile MCCB (Schneider ComPact NS1000N 1000A) ana şalter ve akım trafosu pano entegrasyonlarını gözlemledim."
       ],
-      "skills": ["SolidWorks", "Siemens NX CAM", "CNC Takım Yolu", "Schneider ATV930", "DIN 6935"]
+      "skills": ["SolidWorks", "DIN 6935", "Schneider ATV930", "Kumanda Panoları", "MCCB / Güç Dağıtımı"]
     },
     {
       "id": "exp-3",
@@ -437,8 +438,8 @@ export const initialPortfolioData: PortfolioData = {
       "location": "Kayseri, Türkiye",
       "description": "TÜBİTAK Efficiency Challenge Elektromobil yarışında finalist olan elektrikli prototip yarış aracının mekanik tasarımı ve imalatı.",
       "highlights": [
-        "SolidWorks ile elektrikli araç şasisi, süspansiyon geometrisi ve mekanik montaj modellemelerini yürüttüm.",
-        "Hafif kompozit gövde kalıp ve vakum infüzyon imalat süreçlerinde aktif görev aldım.",
+        "SolidWorks ile elektrikli araç şasi, gövde ve güç aktarma organlarının 3B CAD modellemelerini gerçekleştirdim.",
+        "Kompozit malzeme üretimi ve mekanik montaj süreçlerinde aktif görev alarak aracın hafifletilmesi ve verimlilik artışına katkı sağladım.",
         "TÜBİTAK ve TEKNOFEST teknik kontrollerinden tam not alarak finalist olma başarısı elde ettik."
       ],
       "skills": ["SolidWorks", "Şasi Tasarımı", "Kompozit İmalat", "TÜBİTAK EC"],
