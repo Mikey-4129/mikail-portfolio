@@ -7,32 +7,32 @@
     "heroBadge": "Yeni Mezun Mekatronik Mühendisi • Savunma Sanayii, Aviyonik & Robotik",
     "graduationInfo": "Erciyes Üniversitesi • 2026 Mezuniyet Aşaması",
     "location": "Kocaeli, Türkiye (Kocaeli, İstanbul, Ankara & Savunma Sanayii Fırsatlarına Açık)",
-    "bio": "Erciyes Üniversitesi Mekatronik Mühendisliği mezuniyet aşamasında; endüstriyel robotik hücre entegrasyonu, emniyetli PLC otomasyonu (S7-1500F / TIA Portal V19), çok katmanlı PCB/aviyonik tasarımı, sensör füzyonu ve ANSYS FEA alanlarında saha ve Ar-Ge deneyimine sahip mühendis adayıyım. TROESTER Robotics ve Rokeron Otomotiv stajlarıyla FAT kabul testleri, ABB RobotStudio/RAPID, Cognex görüntü işleme ve EPLAN ISO 1219-1 mühendislik dokümantasyonunda uygulamalı tecrübe kazandım.",
+    "bio": "Erciyes Üniversitesi Mekatronik Mühendisliği mezuniyet aşamasında; gömülü sistemler, çok katmanlı PCB/aviyonik tasarımı, sensör füzyonu, ANSYS FEA ve endüstriyel robotik/otomasyon alanlarında uygulamalı proje ve staj deneyimine sahip mühendis adayıyım. TROESTER Robotics ve Rokeron Otomotiv stajlarında ABB robot programlama, ABB RobotStudio simülasyonu, Siemens TIA Portal PLC programlama, sistem devreye alma ve FAT kabul testleri süreçlerinde deneyim kazandım.",
     "email": "mikailgn92@gmail.com",
     "github": "https://github.com/Mikey-4129",
     "linkedin": "https://www.linkedin.com/in/mikail-gnr",
     "phone": "+90 554 822 45 35",
     "cvUrl": "/Mikail_CV.pdf",
     "verifiedBadge": "Erciyes Üniv. Mekatronik Mühendisi (CSWA Sertifikalı)",
-    "quote": "Savunma, aviyonik ve robotik sistemlerde güvenilirlik; emniyetli kontrol mimarisi, EMI-izole çok katmanlı PCB donanımı, hataya dayanıklı sensör füzyonu ve titiz FAT/V&V doğrulamasının kesişimidir.",
-    "aboutPhilosophy": "V-Model doğrulama (V&V), arayüz kontrolü (ICD), deterministik haberleşme protokolleri (PROFINET, CAN-bus, SPI, UART, WebSockets) ve fonksiyonel emniyet prensiplerini birleştirerek savunma sanayiinde yüksek güvenilirlikli sistem mühendisliği çözümleri üretmeyi hedefliyorum.",
+    "quote": "Savunma, aviyonik ve robotik sistemlerde güvenilirlik; temiz kontrol mimarisi, EMI-izole çok katmanlı PCB donanımı, hataya dayanıklı sensör füzyonu ve titiz test/doğrulamanın kesişimidir.",
+    "aboutPhilosophy": "V-Model doğrulama (V&V), arayüz kontrolü (ICD) ve deterministik haberleşme protokolleri (PROFINET, CAN-bus, SPI, UART, WebSockets) prensiplerini benimseyerek savunma sanayiinde yüksek güvenilirlikli sistem mühendisliği çözümleri üretmeyi hedefliyorum.",
     "aboutDetails": [
-      "TROESTER Robotics stajında çift ABB IRB 660-250/3.15 robotlu 32 konveyörlü paletleme hattında (RA-26-134) S7-1500F Safety PLC, Cognex kamera PROFINET entegrasyonu, RAPID TriggL çevrim optimizasyonu, SafeMove kontrolleri ve müşteri FAT kabul testlerinde görev aldım.",
-      "RA-26-032 kablo sarma hücresinin ABB RobotStudio 3B sanal istasyonunu (Smart Components / Station Logic) kurguladım; RA-26-134 ve RA-25-117 robotik hücrelerinin ISO 1219-1 / IEC 81346 EPLAN pnömatik devre şemalarını ve TR/EN bakım kılavuzlarını hazırladım.",
+      "TROESTER Robotics stajında (24 iş günü) ABB RobotStudio ile 3B robot hücresi simülasyonu, ABB robot programlama, Siemens TIA Portal PLC programlama, saha devreye alma ve Fabrika Kabul Testi (FAT) süreçlerinde uygulamalı deneyim kazandım.",
+      "Rokeron Otomotiv stajında (IATF 16949 şasi üretim tesisi) Siemens PLC/PROFINET arıza teşhisi, ABB robot bakım/TCP kalibrasyonu ve Excel VBA bakım dijitalleştirme yazılımı üzerinde çalıştım.",
       "TEKNOFEST Roket Yarışması Yüksek İrtifa kategorisinde (VoltaROKET) ROKETSAN standartlarında aviyonik uçuş kontrol kartı PCB tasarımı ve STM32 telemetri mimarisi geliştirdim.",
       "Çift işlemcili (RP2040 + RPi Zero 2 W) dört ayaklı mobil robot (MTU-2), 5 bölgeli piezo/IR sensör füzyonlu (FSM) taktik IoT bitirme projesi ve ANSYS Workbench modal/rezonans FEA analizlerini uçtan uca tamamladım."
     ]
   },
   "stats": [
     { "id": "stat-1", "label": "CAD / CAM Sertifikası", "value": "CSWA", "subtext": "Dassault Systèmes / TEKYAZ" },
-    { "id": "stat-2", "label": "Robotik & Otomasyon", "value": "S7-1500F & ABB", "subtext": "PROFINET, RAPID & FAT" },
+    { "id": "stat-2", "label": "Robotik & Otomasyon", "value": "ABB & TIA Portal", "subtext": "RobotStudio, PLC & FAT" },
     { "id": "stat-3", "label": "Aviyonik & Donanım", "value": "Altium & STM32", "subtext": "Çok Katmanlı & EMI İzole" },
     { "id": "stat-4", "label": "Hedef Sektör", "value": "Savunma Sanayii", "subtext": "Sistem Müh. & V&V" }
   ],
   "highlights": [
     {
       "id": "hl-1",
-      "title": "TROESTER Robotics — Çift ABB Robotlu Paletleme, S7-1500F, Cognex & EPLAN (FAT)",
+      "title": "TROESTER Robotics — ABB RobotStudio Simülasyon, Robot/PLC Programlama & FAT",
       "category": "Robotik & Otonom",
       "iconName": "Factory"
     },
@@ -73,18 +73,18 @@
       "name": "Sistem Mühendisliği, V&V & Sensör Füzyonu",
       "category": "Sistem & Kontrol",
       "level": "Ana Uzmanlık",
-      "description": "Sistem Mimarisi, Alt Sistem Arayüz Kontrolü (ICD), V-Model doğrulama (V&V), müşteri FAT/SAT kabul testleri, fonksiyonel emniyet (SafeMove) ve FSM sensör füzyonu.",
+      "description": "Sistem Mimarisi, Alt Sistem Arayüz Kontrolü (ICD), V-Model doğrulama (V&V), Fabrika Kabul Testleri (FAT), FSM sensör füzyonu ve kök neden arıza teşhisi.",
       "icon": "Layers",
-      "tags": ["Sistem Mimarisi", "ICD", "FAT / SAT", "SafeMove", "FSM", "RCA"]
+      "tags": ["Sistem Mimarisi", "ICD", "V&V", "FAT", "FSM", "Arıza Teşhisi"]
     },
     {
       "id": "sk-4",
-      "name": "Haberleşme & Endüstriyel Protokoller",
+      "name": "Haberleşme & Protokoller",
       "category": "Haberleşme & Yazılım",
       "level": "Ana Uzmanlık",
-      "description": "PROFINET (RT/IRT, GSDML), CAN-bus, Modbus TCP/RTU, SPI, I2C, UART, WebSockets (RFC 6455) ve 38 kHz optik/RF taşıyıcı modülasyonu.",
+      "description": "Endüstriyel ve gömülü haberleşme protokolleri: PROFINET, CAN-bus, Modbus TCP/RTU, SPI, I2C, UART, WebSockets (RFC 6455) ve 38 kHz optik/RF modülasyonu.",
       "icon": "Radio",
-      "tags": ["PROFINET", "CAN-bus", "SPI / I2C / UART", "Modbus", "WebSockets", "GSDML"]
+      "tags": ["PROFINET", "CAN-bus", "SPI / I2C / UART", "Modbus", "WebSockets", "Telemetri"]
     },
     {
       "id": "sk-5",
@@ -106,21 +106,21 @@
     },
     {
       "id": "sk-7",
-      "name": "Siemens TIA Portal V19 & S7-1500F Safety PLC",
+      "name": "Siemens TIA Portal & PLC Programlama",
       "category": "Sistem & Kontrol",
-      "level": "İleri Düzey",
-      "description": "S7-1500F Safety PLC, S7-1500/1200, ET 200S, Ladder/SCL blokları, Cognex Vision PROFINET entegrasyonu, Festo CMMT-AS/VTUG-14, ABB ACS180 ve saha devreye alma.",
+      "level": "Uygulamalı",
+      "description": "S7-1500, S7-1200 ve ET 200S PLC sistemlerinde Ladder/SCL programlama, S7-PLCSIM simülasyonu, çevrimiçi arıza teşhisi ve saha devreye alma.",
       "icon": "Factory",
-      "tags": ["TIA Portal V19", "S7-1500F", "SCL / Ladder", "Cognex Vision", "Festo Servo", "ABB ACS180"]
+      "tags": ["TIA Portal", "S7-1500", "S7-1200", "ET 200S", "Ladder / SCL", "Devreye Alma"]
     },
     {
       "id": "sk-8",
-      "name": "ABB RobotStudio, RAPID & EPLAN Pnömatik",
+      "name": "ABB RobotStudio & Robot Programlama",
       "category": "CAD / CAM & FEA Analiz",
-      "level": "İleri Düzey",
-      "description": "ABB OmniCore RAPID (TriggL, World Zones), RobotStudio 3B sanal hücre ve Smart Component simülasyonu, KUKA hücre analizi, EPLAN Fluid ve ISO 1219-1 / IEC 81346 şema & BOM.",
+      "level": "Uygulamalı",
+      "description": "ABB RobotStudio ile 3B sanal hücre yerleşimi ve çevrim simülasyonu, temel ABB robot programlama, sistem devreye alma ve FAT test süreçleri.",
       "icon": "Bot",
-      "tags": ["ABB RobotStudio", "RAPID / TriggL", "EPLAN", "ISO 1219-1", "IEC 81346", "Schmalz SCTSi"]
+      "tags": ["ABB RobotStudio", "ABB Robot Programlama", "3B Hücre Simülasyonu", "FAT Testleri", "Devreye Alma"]
     },
     {
       "id": "sk-9",
@@ -135,28 +135,24 @@
   "projects": [
     {
       "id": "proj-6",
-      "title": "Endüstriyel Robotik Hücre Entegrasyonu, Simülasyonu & EPLAN Pnömatik (TROESTER)",
-      "subtitle": "RA-26-134, RA-26-032 & RA-25-117 • S7-1500F Safety PLC, ABB RobotStudio & ISO 1219-1",
+      "title": "Endüstriyel Robotik Hücre Simülasyonu & Devreye Alma (TROESTER Robotics Stajı)",
+      "subtitle": "ABB RobotStudio 3B Simülasyon, ABB Robot/PLC Programlama & Sistem FAT Testleri",
       "category": "Robotik & Otonom",
-      "summary": "Çift ABB IRB 660-250/3.15 robotlu 32 konveyörlü paletleme hattında PLC/PROFINET/Cognex devreye alma ve FAT testleri; KUKA kablo sarma hücresinin 3B RobotStudio simülasyonu; iki endüstriyel hücrenin ISO 1219-1 / IEC 81346 EPLAN pnömatik şemaları.",
-      "description": "TROESTER Robotics bünyesindeki endüstriyel otomasyon projelerinde saha devreye alma, 3B sanal doğrulama ve standart mühendislik dokümantasyonu uçtan uca yürütüldü. RA-26-134 çift robotlu boya kovası paletleme hattında Siemens S7-1500F Safety PLC, Festo CMMT-AS 3 eksenli servo gripper, ABB ACS180 sürücüler ve Cognex endüstriyel kameralar PROFINET üzerinden entegre edilip resmi müşteri FAT kabul testleri doğrulandı. RA-26-032 kablo sarma hücresi ABB RobotStudio üzerinde Smart Component ve Station Logic ile simüle edildi. RA-26-134 ve RA-25-117 (9 m doğrusal eksenli ABB IRB 6710, 11 gripperlı otomatik takım değiştirici, 16 kanallı PROFINET Schmalz SCTSi) hücreleri için sıfırdan ISO 1219-1 / IEC 81346 EPLAN pnömatik devre şemaları ve TR/EN kullanım kılavuzları üretildi.",
+      "summary": "24 iş günlük endüstriyel robotik stajı kapsamında ABB RobotStudio ile 3B sanal hücre simülasyonu, ABB robot ve Siemens TIA Portal PLC programlama uygulamaları ile saha devreye alma ve FAT test süreçleri.",
+      "description": "TROESTER Robotics bünyesinde gerçekleştirdiğim 1 aylık staj süresince endüstriyel robotik otomasyon projelerinin sanal simülasyondan saha devreye almaya ve Fabrika Kabul Testi'ne (FAT) kadar olan işleyişini yerinde gözlemleyip uygulamalı destek verdim.",
       "featured": true,
-      "metrics": "32 Konveyör / 60 kW Çift Robot • 4 sn/Kova FAT Çevrimi • ISO 1219-1 & IEC 81346 EPLAN",
-      "tools": ["Siemens S7-1500F", "TIA Portal V19", "ABB RobotStudio", "RAPID (TriggL)", "PROFINET", "Cognex Vision", "EPLAN ISO 1219-1", "Festo CMMT-AS", "Schmalz SCTSi"],
+      "metrics": "3B Sanal Hücre Simülasyonu • Robot & PLC Uygulamaları • Saha Devreye Alma & FAT",
+      "tools": ["ABB RobotStudio", "ABB Robot Programlama", "Siemens TIA Portal", "PLC Programlama", "FAT Testleri", "Devreye Alma"],
       "githubUrl": "",
       "liveUrl": "",
       "image": "/images/troester-robotstudio-3d.png",
       "gallery": [
-        "/images/troester-robotstudio-3d.png",
-        "/images/troester-pnomatik-ra26134.png",
-        "/images/troester-pnomatik-ra25117.png",
-        "/images/troester-profinet-topology.png"
+        "/images/troester-robotstudio-3d.png"
       ],
       "architectureDetails": [
-        "RA-26-134 (Çift ABB IRB 660-250/3.15 OmniCore): S7-1500F Safety PLC, Festo CMMT-AS/EMMT-AS 3 eksenli servo gripper, ABB ACS180 sürücüler, Murrelektronik PROFINET saha I/O ve SICK sensörlerinin saha devreye alma ve arıza teşhisi gerçekleştirildi.",
-        "Cognex kameralar PROFINET üzerinden reçete bazlı kapak açma çentiği algılamasına bağlandı; Ladder/SCL 4 sensörlü kademeli buffer mantığı, TOF/TP HMI–PLC–Robot senkronizasyonu ve WZHomeJointDef çift robot yedekleme senaryosu devreye alındı.",
-        "ABB OmniCore RAPID kodunda TriggL eş zamanlı tetikleme ile 4 sn/kova müşteri çevrim hedefi doğrulandı; SafeMove Standard (Kat. 0/1 duruş, 250 mm/s kurulum hızı) emniyet kontrolleri ve resmi FAT testleri tamamlandı.",
-        "RA-26-032 hücresinin RobotStudio 3B sanal istasyonu ile RA-26-134 (Festo MSB6-1/2, VTUG-14) ve RA-25-117 (11 gripper, 16 kanallı PROFINET Schmalz SCTSi, VUVG, VN-14) hücrelerinin EPLAN pnömatik şemaları ve TR/EN kılavuzları hazırlandı."
+        "ABB RobotStudio ortamında endüstriyel robot hücresinin 3B sanal istasyon yerleşimi, temel akış mantığı ve çevrim simülasyonu çalışmaları gerçekleştirildi.",
+        "ABB robot programlama ve Siemens TIA Portal üzerinde PLC programlama süreçleri sahada incelenerek yazılım ve kontrol uygulamalarına destek verildi.",
+        "Otomasyon hatlarının saha devreye alma aşamaları ve Fabrika Kabul Testi (FAT) doğrulama süreçlerinde görev alındı."
       ]
     },
     {
@@ -271,14 +267,13 @@
       "period": "11/2026 – 12/2026 (24 İş Günü)",
       "type": "Staj",
       "location": "Tuzla / İstanbul",
-      "description": "Endüstriyel robotik sistem entegratörü bünyesinde çift robotlu paletleme, kablo sarma ve abkant besleme otomasyon hücrelerinin devreye alma, simülasyon, EPLAN dokümantasyonu ve müşteri FAT kabul testleri.",
+      "description": "Endüstriyel robotik otomasyon alanında gerçekleştirdiğim 24 iş günlük staj sürecinde sistem geliştirme, simülasyon ve saha süreçlerinde uygulamalı deneyim kazandım.",
       "highlights": [
-        "RA-26-134 (32 konveyör, 60 kW, çift ABB IRB 660-250/3.15 OmniCore) hattında Siemens S7-1500F Safety PLC (TIA Portal V19), Festo CMMT-AS/EMMT-AS servo gripper, ABB ACS180 sürücüler, Murrelektronik PROFINET I/O ve SICK sensörlerinin saha devreye alma ve arıza gideriminde görev aldım.",
-        "Cognex endüstriyel kameraları PROFINET üzerinden entegre ettim; Ladder/SCL kademeli buffer, TOF/TP HMI–PLC–Robot senkronizasyonu ve WZHomeJointDef çift robot yedekleme senaryolarını devreye aldım.",
-        "ABB OmniCore RAPID modüler yazılımında TriggL tetikleme ile 4 sn/kova hedefini doğruladım; SafeMove Standard (Kat. 0/1 duruş, 250 mm/s) kontrolleri ve müşteri kalite ekibiyle resmi FAT testlerine katıldım.",
-        "RA-26-032 hücresinin ABB RobotStudio 3B sanal istasyonunu (Smart Components/Station Logic) kurguladım; RA-26-134 ve RA-25-117 (9 m eksenli ABB IRB 6710, 11 gripper, 16 kanallı PROFINET Schmalz SCTSi) hücrelerinin ISO 1219-1 / IEC 81346 EPLAN pnömatik şemalarını ve TR/EN bakım kılavuzlarını hazırladım."
+        "ABB RobotStudio ortamında endüstriyel robot hücresinin 3B sanal istasyon yerleşimi, temel akış mantığı ve çevrim simülasyonu çalışmalarını gerçekleştirdim.",
+        "ABB robot programlama ve Siemens TIA Portal üzerinde PLC programlama süreçlerini sahada inceleyerek yazılım ve kontrol uygulamalarına destek verdim.",
+        "Endüstriyel robotik otomasyon hatlarının saha devreye alma aşamaları ile Fabrika Kabul Testi (FAT) doğrulama süreçlerinde görev aldım."
       ],
-      "skills": ["Siemens S7-1500F", "TIA Portal V19", "ABB RobotStudio", "RAPID / TriggL", "Cognex Vision", "PROFINET", "EPLAN ISO 1219-1", "FAT"]
+      "skills": ["ABB RobotStudio", "ABB Robot Programlama", "Siemens TIA Portal", "PLC Programlama", "FAT Testleri", "Devreye Alma"]
     },
     {
       "id": "exp-1",
