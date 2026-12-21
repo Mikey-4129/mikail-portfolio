@@ -120,10 +120,10 @@ export const initialPortfolioData: PortfolioData = {
     "cvUrl": "/Mikail_CV.pdf",
     "verifiedBadge": "Erciyes Üniv. Mekatronik Mühendisi (CSWA Sertifikalı)",
     "quote": "Savunma, aviyonik ve robotik sistemlerde güvenilirlik; temiz kontrol mimarisi, EMI-izole çok katmanlı PCB donanımı, hataya dayanıklı sensör füzyonu ve titiz test/doğrulamanın kesişimidir.",
-    "aboutPhilosophy": "V-Model doğrulama (V&V), arayüz kontrolü (ICD) ve deterministik haberleşme protokolleri (PROFINET, CAN-bus, SPI, UART, WebSockets) prensiplerini benimseyerek savunma sanayiinde yüksek güvenilirlikli sistem mühendisliği çözümleri üretmeyi hedefliyorum.",
+    "aboutPhilosophy": "Donanım-yazılım entegrasyonu, sistem testi ve doğrulama ile haberleşme protokolleri (PROFINET, CAN-bus, SPI, UART, WebSockets) alanlarındaki deneyimimi savunma sanayiinde güvenilir sistem çözümlerine dönüştürmeyi hedefliyorum.",
     "aboutDetails": [
       "TROESTER Robotics stajında (24 iş günü) ABB RobotStudio ile 3B robot hücresi simülasyonu, ABB robot programlama, Siemens TIA Portal PLC programlama, saha devreye alma ve Fabrika Kabul Testi (FAT) süreçlerinde uygulamalı deneyim kazandım.",
-      "Rokeron Otomotiv stajında (IATF 16949 şasi üretim tesisi) Siemens PLC/PROFINET arıza teşhisi, ABB robot bakım/TCP kalibrasyonu ve Excel VBA bakım dijitalleştirme yazılımı üzerinde çalıştım.",
+      "Rokeron Otomotiv stajında (otomotiv şasi üretim tesisi) Siemens PLC/PROFINET arıza teşhisi, ABB robot bakım/TCP kalibrasyonu ve Excel VBA bakım dijitalleştirme yazılımı üzerinde çalıştım.",
       "TEKNOFEST Roket Yarışması Yüksek İrtifa kategorisinde (VoltaROKET) ROKETSAN standartlarında aviyonik uçuş kontrol kartı PCB tasarımı ve STM32 telemetri mimarisi geliştirdim.",
       "Çift işlemcili (RP2040 + RPi Zero 2 W) dört ayaklı mobil robot (MTU-2), 5 bölgeli piezo/IR sensör füzyonlu (FSM) taktik IoT bitirme projesi ve ANSYS Workbench modal/rezonans FEA analizlerini uçtan uca tamamladım."
     ]
@@ -132,7 +132,7 @@ export const initialPortfolioData: PortfolioData = {
     { "id": "stat-1", "label": "CAD / CAM Sertifikası", "value": "CSWA", "subtext": "Dassault Systèmes / TEKYAZ" },
     { "id": "stat-2", "label": "Robotik & Otomasyon", "value": "ABB & TIA Portal", "subtext": "RobotStudio, PLC & FAT" },
     { "id": "stat-3", "label": "Aviyonik & Donanım", "value": "Altium & STM32", "subtext": "Çok Katmanlı & EMI İzole" },
-    { "id": "stat-4", "label": "Hedef Sektör", "value": "Savunma Sanayii", "subtext": "Sistem Müh. & V&V" }
+    { "id": "stat-4", "label": "Hedef Sektör", "value": "Savunma Sanayii", "subtext": "Sistem & Gömülü Müh." }
   ],
   "highlights": [
     {
@@ -175,12 +175,12 @@ export const initialPortfolioData: PortfolioData = {
     },
     {
       "id": "sk-3",
-      "name": "Sistem Mühendisliği, V&V & Sensör Füzyonu",
+      "name": "Sistem Entegrasyonu & Sensör Füzyonu",
       "category": "Sistem & Kontrol",
       "level": "Ana Uzmanlık",
-      "description": "Sistem Mimarisi, Alt Sistem Arayüz Kontrolü (ICD), V-Model doğrulama (V&V), Fabrika Kabul Testleri (FAT), FSM sensör füzyonu ve kök neden arıza teşhisi.",
+      "description": "Sistem Mimarisi, Donanım-Yazılım Entegrasyonu, Test & Doğrulama, Fabrika Kabul Testleri (FAT), FSM sensör füzyonu ve kök neden arıza teşhisi.",
       "icon": "Layers",
-      "tags": ["Sistem Mimarisi", "ICD", "V&V", "FAT", "FSM", "Arıza Teşhisi"]
+      "tags": ["Sistem Mimarisi", "Entegrasyon", "Test & Doğrulama", "FAT", "FSM", "Arıza Teşhisi"]
     },
     {
       "id": "sk-4",
@@ -387,13 +387,13 @@ export const initialPortfolioData: PortfolioData = {
       "period": "08/2026 – 09/2026 (24 İş Günü)",
       "type": "Staj",
       "location": "Dilovası / Kocaeli",
-      "description": "Ford, Togg ve Mercedes-Benz OEM güvenlik kritik yapısal şasi parçaları üretim tesisinde (IATF 16949 standartlarında) otomasyon, robotik hücre ve bakım süreçleri.",
+      "description": "Ford, Togg ve Mercedes-Benz OEM şasi parçaları üretim tesisinde otomasyon, robotik hücre ve bakım süreçleri.",
       "highlights": [
         "Siemens S7-1500/1200 ve ET 200S PLC'lerde TIA Portal v16 online teşhis yaptım; ET 200S PII sınırını 128 Bayttan 1024 Bayta genişleterek Keyence kablosuz barkod okuyucu GSDML PROFINET veri kilitlenmesini çözdüm.",
         "ABB endüstriyel punta kaynak robotlarında End-Effector adaptör revizyonu, TCP kalibrasyonu ve sensör/kablo arıza teşhisi süreçlerini yürüttüm.",
         "MTTR ve duruş (Downtime) takibini dijitalleştiren Excel VBA makro yazılımını devreye aldım; 360° 4 yönlü Edge IPC SCADA/Andon fizibilitesini hazırladım."
       ],
-      "skills": ["Siemens PLC", "PROFINET GSDML", "ABB Robot TCP", "IATF 16949", "Excel VBA"]
+      "skills": ["Siemens PLC", "PROFINET GSDML", "ABB Robot TCP", "TIA Portal", "Excel VBA"]
     },
     {
       "id": "exp-2",
